@@ -122,6 +122,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "DOT MATRIX",
+        "description": "DOT MATRIX — dot-matrix digit ripple face, CMF remake\n\nv1.0.3 adds a battery display on screen-on. It can't be turned off, so if that bothers you, don't update.\n100-70 shows green, 70-20 yellow, 20-0 red. No update for mi band 9.\n\n\nThe whole screen is covered in small dots. Most of them just sit there dimly; the ones that light up spell out the time, with the weekday and date hanging small above it. When you raise your wrist, a ring of ripples spreads out through the dots and fades away at the edge. A remake of the CMF dot-matrix face.\nSupports Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "ドットマトリクス DOT MATRIX",
+        "description": "DOT MATRIX — ドットマトリクス数字の波紋文字盤、CMF リメイク\n\nv1.0.3 で画面点灯時のバッテリー表示を追加しました。オフにはできないので、気になる方は更新しないでください。\n100〜70 は緑、70〜20 は黄、20〜0 は赤で表示されます。mi band 9 は更新なしです。\n\n\n画面いっぱいに小さな丸い点が敷き詰められています。ほとんどはただ暗く佇んでいて、光った点がちょうど時刻を描き、曜日と日付がその上に小さく添えられています。手首を上げると、ドットの中から波紋がひと輪広がり、端まで届くと消えていきます。CMF のドットマトリクス文字盤のリメイクです。\nXiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応\n更新：REDMI Watch 6 版を追加しました\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
